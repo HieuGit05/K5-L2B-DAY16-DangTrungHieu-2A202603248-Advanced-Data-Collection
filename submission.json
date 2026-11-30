@@ -1,22 +1,22 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "248",
   "track": "A",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "coco-val2017-pool4000-seed16",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
-      "seed": null
+      "name": "Lấy mẫu ngẫu nhiên đều từ pool",
+      "seed": 16
     },
     "proposed": {
-      "name": "",
+      "name": "SAHI-disagreement: xếp hạng ảnh theo số người nhỏ (cao < 32 px, conf >= 0,10) mà suy luận cắt lát SAHI 320 px tìm thấy nhưng YOLOv8n chạy cả ảnh không phát hiện (IoU < 0,50); không dùng nhãn pool",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": null,
-    "target_failure": ""
+    "split_rule": "Trộn ngẫu nhiên 5.000 ảnh COCO val2017 với seed 16: 1.000 ảnh đầu làm dev (chỉ dùng chọn tham số), 4.000 ảnh còn lại làm pool. Mỗi ảnh chỉ thuộc một tập; COCO không có mã cảnh nên group_id = unknown.",
+    "verification_rule": "Khóa cả hai danh sách (sha256 trong evidence/locked_selection.json) rồi mới đọc nhãn pool. Detector cần kiểm: YOLOv8n (ultralytics 8.4.223, imgsz 640), ngưỡng tin cậy 0,25, lớp person. Một người nhãn gốc (iscrowd = 0) được coi là đã phát hiện nếu có dự đoán person với IoU >= 0,50.",
+    "k": 50,
+    "target_failure": "Ảnh có ít nhất một người trong nhãn COCO (iscrowd = 0) có khung bao cao dưới 32 px mà YOLOv8n (conf 0,25, imgsz 640) không phát hiện, tức không có dự đoán person nào đạt IoU >= 0,50 với khung đó."
   }
 }

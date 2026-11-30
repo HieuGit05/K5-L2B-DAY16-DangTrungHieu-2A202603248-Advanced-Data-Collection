@@ -1,0 +1,4 @@
+method,name,hits,k,rate,diff_pp_vs_baseline
+baseline,Chọn ngẫu nhiên (seed 16),13,50,0.26,0.0
+proposed,SAHI-disagreement,42,50,0.84,58.0
+pool_all,Toàn bộ pool (tham chiếu),510,4000,0.1275,

@@ -1,0 +1,16 @@
+# Dữ liệu gốc (COCO ~1.5 GB) - không đẩy lên GitHub
+data/
+
+# Trọng số mô hình và kết quả chạy trung gian
+*.pt
+runs/
+outputs/cache/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Cấu hình cá nhân của Claude Code
+.claude/
