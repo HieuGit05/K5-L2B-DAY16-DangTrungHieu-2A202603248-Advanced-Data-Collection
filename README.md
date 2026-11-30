@@ -78,7 +78,6 @@ Kết quả ví dụ: đối chứng 0/2, cách của nhóm 1/2, chênh lệch *
 
 ## Khung báo cáo nộp bài
 
-Điền nội dung thật dưới từng mục sau.
 
 ### Vấn đề và nghiên cứu
 
