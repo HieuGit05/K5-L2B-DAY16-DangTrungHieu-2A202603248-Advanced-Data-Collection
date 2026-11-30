@@ -171,6 +171,7 @@ Baseline lần này may mắn hơn kỳ vọng: 26%, trong khi tỷ lệ của c
 - [evidence/dev_tuning.csv](evidence/dev_tuning.csv): 16 cấu hình đã thử trên dev
 - [evidence/locked_selection.json](evidence/locked_selection.json): danh sách đã khóa kèm sha256
 - [data_manifest.csv](data_manifest.csv): 100 ảnh đã chọn
+- [evidence/verification_audit.md](evidence/verification_audit.md): biên bản kiểm chéo số liệu, 8 ca sai và 4 ảnh minh họa. Chạy lại bằng `python verify_evidence.py` (48 mục, chỉ cần Python, không cần dữ liệu COCO)
 
 **Ảnh minh họa** (trong [evidence/figures/](evidence/figures/)). Màu khung: đỏ = người nhỏ trong nhãn bị bỏ sót; xanh lá = người nhỏ đã được phát hiện; xanh dương = YOLO chạy cả ảnh; vàng = người mới do SAHI tìm thêm.
 
